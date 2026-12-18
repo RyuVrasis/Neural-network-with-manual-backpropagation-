@@ -1,5 +1,3 @@
-### Task 1 postman
- 
 # Feedforward Neural Network with Manual Backpropagation
 
 A small feedforward neural network implemented from scratch in NumPy — including the forward pass, manual backpropagation (no autograd/`.backward()`), and gradient descent training — to classify handwritten digits from the `sklearn` `digits` dataset.
